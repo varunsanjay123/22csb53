@@ -1,0 +1,32 @@
+
+
+.container{
+  height: 100vh;
+  font-family: sans-serif;
+  background-color: rgb(118, 218, 221);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+}
+.main{
+  padding: 10px;
+
+}
+.search-bar{
+  border: none;
+  padding: 20px;
+  width: 500px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.clickme{
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    display: block;
+    margin-left: 43%;
+    margin-top: 10px;
+}
